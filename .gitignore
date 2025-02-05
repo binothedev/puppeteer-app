@@ -8,7 +8,7 @@ package-lock.json
 dist/
 
 #Environment variables
-.env
 
 #log files
 *.log
+config.bat
